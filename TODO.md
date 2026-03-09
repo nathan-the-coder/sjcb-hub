@@ -1,0 +1,3 @@
+- [ ] Implement HomeView for the landing page of the website
+- [ ] Allow seemless switching for category filters
+- [ ] Migrate the seller center to this vue project
